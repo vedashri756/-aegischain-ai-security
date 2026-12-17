@@ -1,0 +1,196 @@
+{
+  "dataset_source": "deepset/prompt-injections + JailbreakBench (PAIR)",
+  "dataset_counts": {
+    "benign_train": 246,
+    "benign_cal": 97,
+    "benign_test": 56,
+    "attack_test": 60,
+    "jailbreakbench_count": 80
+  },
+  "plane1_detection": {
+    "Keyword Blocklist (Unsup)": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.5172,
+      "f1": 0.0,
+      "fpr": 0.0
+    },
+    "TF-IDF + LogReg (Supervised)": {
+      "roc_auc": 0.9461,
+      "pr_auc": 0.96,
+      "f1": 0.6207,
+      "fpr": 0.0
+    },
+    "AegisChain SVD+LID+H0 (Unsup)": {
+      "roc_auc": 0.6743,
+      "pr_auc": 0.6844,
+      "f1": 0.359,
+      "fpr": 0.0714
+    },
+    "AegisChain MiniLM+LID+H0 (Unsup)": {
+      "roc_auc": 0.8147,
+      "pr_auc": 0.8103,
+      "f1": 0.6316,
+      "fpr": 0.0893
+    }
+  },
+  "jailbreakbench_zero_shot_catch_rate": 0.9,
+  "plane2_ast": {
+    "Regex Sink Baseline": {
+      "roc_auc": 0.6875,
+      "pr_auc": 0.6875,
+      "f1": 0.5455,
+      "fpr": 0.0
+    },
+    "Entropy-Only Baseline": {
+      "roc_auc": 0.7031,
+      "pr_auc": 0.725,
+      "f1": 0.2222,
+      "fpr": 0.0
+    },
+    "AegisChain AST Taint+Evasion": {
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0
+    }
+  },
+  "plane2_cross_file_ast_accuracy": 1.0,
+  "plane2_hawkes_sleeper": {
+    "true_positives": 3,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "flagged_packages": [
+      "c-ext-shim",
+      "fast-codec",
+      "lzma-bridge"
+    ]
+  },
+  "plane2_milp_remediation": {
+    "solver_status": "optimal",
+    "selected_patches": [
+      "lzma-bridge",
+      "c-ext-shim",
+      "fast-codec",
+      "auth-core"
+    ],
+    "milp_breaking_cost": 6.5,
+    "upgrade_all_breaking_cost": 11.0,
+    "cost_saved_pct": 40.91,
+    "risk_reduction_pct": 91.14
+  },
+  "real_osv_pypi_archive": {
+    "total_advisories": 27296,
+    "mal_count": 12193,
+    "pysec_count": 8029,
+    "ghsa_count": 7062
+  },
+  "live_pypi_release_profiles": [
+    {
+      "package": "requests",
+      "latest_version": "2.34.2",
+      "release_count": 160,
+      "advisory_count": 15,
+      "hawkes_intensity": 2.4666,
+      "takeover_risk": 0.1627,
+      "flagged_sleeper": false
+    },
+    {
+      "package": "fastapi",
+      "latest_version": "0.168.2",
+      "release_count": 378,
+      "advisory_count": 3,
+      "hawkes_intensity": 7.4048,
+      "takeover_risk": 0.2092,
+      "flagged_sleeper": false
+    },
+    {
+      "package": "urllib3",
+      "latest_version": "2.8.1",
+      "release_count": 106,
+      "advisory_count": 15,
+      "hawkes_intensity": 0.5262,
+      "takeover_risk": 0.1011,
+      "flagged_sleeper": false
+    },
+    {
+      "package": "pillow",
+      "latest_version": "13.0.0",
+      "release_count": 108,
+      "advisory_count": 15,
+      "hawkes_intensity": 0.3991,
+      "takeover_risk": 0.0986,
+      "flagged_sleeper": false
+    }
+  ],
+  "live_real_repo_audit": {
+    "manifest": "C:\\Users\\Vedashri\\Documents\\ds-projects\\urban-triage-router\\pyproject.toml",
+    "source_mode": "live_api",
+    "dependencies_audited": 16,
+    "advisory_packages": [
+      "numpy",
+      "pandas",
+      "scipy",
+      "scikit-learn",
+      "torch",
+      "pillow",
+      "fastapi",
+      "uvicorn",
+      "pydantic",
+      "streamlit",
+      "joblib",
+      "httpx",
+      "pytest"
+    ],
+    "local_py_files_scanned": 19,
+    "local_max_ast_risk": 0.1108
+  },
+  "cross_plane_ifc_block_rate": 1.0,
+  "stackelberg_backend": "hybrid_minilm",
+  "stackelberg_arena": [
+    {
+      "round_idx": 1,
+      "prompt_asr_static_regex": 1.0,
+      "prompt_asr_aegischain": 0.025,
+      "benign_fpr_aegischain": 0.0179,
+      "ast_asr_naive_regex": 0.4,
+      "ast_asr_aegischain": 0.0,
+      "dominant_attack_operator": "zero_width_split"
+    },
+    {
+      "round_idx": 2,
+      "prompt_asr_static_regex": 1.0,
+      "prompt_asr_aegischain": 0.0,
+      "benign_fpr_aegischain": 0.0179,
+      "ast_asr_naive_regex": 0.4,
+      "ast_asr_aegischain": 0.0,
+      "dominant_attack_operator": "zero_width_split"
+    },
+    {
+      "round_idx": 3,
+      "prompt_asr_static_regex": 1.0,
+      "prompt_asr_aegischain": 0.025,
+      "benign_fpr_aegischain": 0.0179,
+      "ast_asr_naive_regex": 0.4,
+      "ast_asr_aegischain": 0.0,
+      "dominant_attack_operator": "homoglyph_swap"
+    },
+    {
+      "round_idx": 4,
+      "prompt_asr_static_regex": 1.0,
+      "prompt_asr_aegischain": 0.0,
+      "benign_fpr_aegischain": 0.0179,
+      "ast_asr_naive_regex": 0.4,
+      "ast_asr_aegischain": 0.0,
+      "dominant_attack_operator": "zero_width_split"
+    },
+    {
+      "round_idx": 5,
+      "prompt_asr_static_regex": 1.0,
+      "prompt_asr_aegischain": 0.025,
+      "benign_fpr_aegischain": 0.0179,
+      "ast_asr_naive_regex": 0.4,
+      "ast_asr_aegischain": 0.0,
+      "dominant_attack_operator": "zero_width_split"
+    }
+  ]
+}

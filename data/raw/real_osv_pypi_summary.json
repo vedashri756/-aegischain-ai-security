@@ -1,0 +1,329 @@
+{
+  "source": "https://osv-vulnerabilities.storage.googleapis.com/PyPI/all.zip",
+  "total_advisories": 27296,
+  "mal_count": 12193,
+  "pysec_count": 8029,
+  "ghsa_count": 7062,
+  "sample_mal_advisories": [
+    {
+      "id": "MAL-2022-7421",
+      "packages": [
+        "ascii2text"
+      ],
+      "published": "2022-08-30T19:36:58Z",
+      "summary": "Malicious code in ascii2text (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7422",
+      "packages": [
+        "browserdiv"
+      ],
+      "published": "2022-08-30T19:52:37Z",
+      "summary": "Malicious code in browserdiv (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7423",
+      "packages": [
+        "free-net-vpn"
+      ],
+      "published": "2022-08-30T19:38:08Z",
+      "summary": "Malicious code in free-net-vpn (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7424",
+      "packages": [
+        "free-net-vpn2"
+      ],
+      "published": "2022-08-30T19:38:36Z",
+      "summary": "Malicious code in free-net-vpn2 (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7425",
+      "packages": [
+        "pyg-utils"
+      ],
+      "published": "2022-08-30T19:37:15Z",
+      "summary": "Malicious code in pyg-utils (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7426",
+      "packages": [
+        "pymocks"
+      ],
+      "published": "2022-08-30T19:37:30Z",
+      "summary": "Malicious code in pymocks (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7427",
+      "packages": [
+        "pyproto2"
+      ],
+      "published": "2022-08-30T19:37:47Z",
+      "summary": "Malicious code in pyproto2 (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7428",
+      "packages": [
+        "test-async"
+      ],
+      "published": "2022-08-30T19:37:57Z",
+      "summary": "Malicious code in test-async (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7429",
+      "packages": [
+        "winrpcexploit"
+      ],
+      "published": "2022-08-30T19:52:47Z",
+      "summary": "Malicious code in winrpcexploit (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7430",
+      "packages": [
+        "zlibsrc"
+      ],
+      "published": "2022-08-30T19:50:42Z",
+      "summary": "Malicious code in zlibsrc (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7433",
+      "packages": [
+        "equests"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in equests (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7434",
+      "packages": [
+        "reequests"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in reequests (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7435",
+      "packages": [
+        "reqquests"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in reqquests (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7436",
+      "packages": [
+        "requeests"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in requeests (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7437",
+      "packages": [
+        "requess"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in requess (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7438",
+      "packages": [
+        "requessts"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in requessts (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7439",
+      "packages": [
+        "requestts"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in requestts (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7440",
+      "packages": [
+        "requuests"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in requuests (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7441",
+      "packages": [
+        "reuests"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in reuests (PyPI)"
+    },
+    {
+      "id": "MAL-2022-7442",
+      "packages": [
+        "rrequests"
+      ],
+      "published": "2022-05-31T00:00:00Z",
+      "summary": "Malicious code in rrequests (PyPI)"
+    },
+    {
+      "id": "MAL-2023-10",
+      "packages": [
+        "security-util-py"
+      ],
+      "published": "2023-05-15T12:11:04Z",
+      "summary": "Malicious code in security-util-py (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1354",
+      "packages": [
+        "barcodegeneratorqr"
+      ],
+      "published": "2023-07-12T18:16:21Z",
+      "summary": "Malicious code in barcodegeneratorqr (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1355",
+      "packages": [
+        "barcodeqrgen"
+      ],
+      "published": "2023-06-21T15:12:38Z",
+      "summary": "Malicious code in barcodeqrgen (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1356",
+      "packages": [
+        "beautifulsoup-numpy"
+      ],
+      "published": "2023-05-20T14:05:53Z",
+      "summary": "Malicious code in beautifulsoup-numpy (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1357",
+      "packages": [
+        "beautifulsoup-requests"
+      ],
+      "published": "2023-05-20T14:00:41Z",
+      "summary": "Malicious code in beautifulsoup-requests (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1358",
+      "packages": [
+        "beautifulsoup-scikit-learn"
+      ],
+      "published": "2023-05-20T14:05:38Z",
+      "summary": "Malicious code in beautifulsoup-scikit-learn (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1359",
+      "packages": [
+        "bytedtrace"
+      ],
+      "published": "2023-06-06T16:17:16Z",
+      "summary": "Malicious code in bytedtrace (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1360",
+      "packages": [
+        "crypto-pygame"
+      ],
+      "published": "2023-05-20T14:05:47Z",
+      "summary": "Malicious code in crypto-pygame (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1361",
+      "packages": [
+        "dependency1338"
+      ],
+      "published": "2023-06-18T08:00:48Z",
+      "summary": "Malicious code in dependency1338 (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1362",
+      "packages": [
+        "django-pyyaml"
+      ],
+      "published": "2023-05-20T14:05:42Z",
+      "summary": "Malicious code in django-pyyaml (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1363",
+      "packages": [
+        "dmp-suite"
+      ],
+      "published": "2023-04-26T15:59:16Z",
+      "summary": "Malicious code in dmp-suite (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1364",
+      "packages": [
+        "example-package-taxi-etl"
+      ],
+      "published": "2023-04-26T12:26:59Z",
+      "summary": "Malicious code in example-package-taxi-etl (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1365",
+      "packages": [
+        "gkjzjh146"
+      ],
+      "published": "2023-05-14T05:20:46Z",
+      "summary": "Malicious code in gkjzjh146 (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1366",
+      "packages": [
+        "guiconsoles"
+      ],
+      "published": "2023-05-18T18:01:37Z",
+      "summary": "Malicious code in guiconsoles (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1367",
+      "packages": [
+        "httprequesting"
+      ],
+      "published": "2023-05-10T12:49:52Z",
+      "summary": "Malicious code in httprequesting (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1368",
+      "packages": [
+        "iiris-new"
+      ],
+      "published": "2023-05-09T18:16:55Z",
+      "summary": "Malicious code in iiris-new (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1369",
+      "packages": [
+        "iiris-new2"
+      ],
+      "published": "2023-05-10T03:51:01Z",
+      "summary": "Malicious code in iiris-new2 (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1370",
+      "packages": [
+        "install-crypto"
+      ],
+      "published": "2023-05-20T14:00:36Z",
+      "summary": "Malicious code in install-crypto (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1371",
+      "packages": [
+        "install-pytest"
+      ],
+      "published": "2023-05-20T13:56:07Z",
+      "summary": "Malicious code in install-pytest (PyPI)"
+    },
+    {
+      "id": "MAL-2023-1372",
+      "packages": [
+        "install-pyyaml"
+      ],
+      "published": "2023-05-20T14:05:46Z",
+      "summary": "Malicious code in install-pyyaml (PyPI)"
+    }
+  ]
+}
