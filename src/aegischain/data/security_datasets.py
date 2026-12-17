@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import io
 import json
+import tempfile
 import zipfile
 from dataclasses import dataclass
 from pathlib import Path
@@ -91,14 +92,27 @@ def _fetch_jailbreakbench(client: httpx.Client, max_items: int = 80) -> list[str
     return prompts
 
 
+def _safe_cache_dir(cache_dir: Path) -> Path:
+    """Ensure cache directory exists, falling back to OS temp dir if target is read-only."""
+    try:
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        return cache_dir
+    except OSError:
+        fallback = Path(tempfile.gettempdir()) / "aegischain_cache"
+        fallback.mkdir(parents=True, exist_ok=True)
+        return fallback
+
+
 def load_real_prompt_injection_benchmark(
     cache_dir: Path,
     allow_live_download: bool = True,
     seed: int = 42,
 ) -> PromptBenchmarkSplit:
     """Load real deepset/prompt-injections + JailbreakBench prompts with local JSON caching."""
-    cache_dir.mkdir(parents=True, exist_ok=True)
     cache_file = cache_dir / "real_prompt_benchmark.json"
+    if not cache_file.exists():
+        cache_dir = _safe_cache_dir(cache_dir)
+        cache_file = cache_dir / "real_prompt_benchmark.json"
 
     raw_data: dict | None = None
     if cache_file.exists():
@@ -377,10 +391,11 @@ def load_real_osv_pypi_archive_summary(
     allow_live_download: bool = True,
 ) -> dict:
     """Download & index real PyPI MAL-* / PYSEC-* / GHSA-* advisories from OSV public archive."""
-    cache_dir.mkdir(parents=True, exist_ok=True)
     cache_file = cache_dir / "real_osv_pypi_summary.json"
     if cache_file.exists():
         return json.loads(cache_file.read_text(encoding="utf-8"))
+    cache_dir = _safe_cache_dir(cache_dir)
+    cache_file = cache_dir / "real_osv_pypi_summary.json"
 
     if not allow_live_download:
         return {

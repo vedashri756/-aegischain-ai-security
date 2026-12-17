@@ -82,7 +82,21 @@ EXFIL_SINKS: frozenset[str] = frozenset(
     }
 )
 
-DEFAULT_PROJECT_ROOT = Path(__file__).resolve().parents[2]
+def _resolve_project_root() -> Path:
+    """Resolve repo root across editable src/ installs, site-packages installs, and Streamlit Cloud."""
+    src_candidate = Path(__file__).resolve().parents[2]
+    if (src_candidate / "data").exists():
+        return src_candidate
+    cwd_candidate = Path.cwd()
+    if (cwd_candidate / "data").exists():
+        return cwd_candidate
+    for parent in Path(__file__).resolve().parents:
+        if (parent / "data").exists():
+            return parent
+    return cwd_candidate
+
+
+DEFAULT_PROJECT_ROOT = _resolve_project_root()
 
 
 @dataclass(frozen=True)
